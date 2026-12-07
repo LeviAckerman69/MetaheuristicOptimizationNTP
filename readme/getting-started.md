@@ -30,10 +30,6 @@ On first launch, the application creates its database and applies migrations aut
 **Local database:** `%LOCALAPPDATA%\MetaheuristicOptimizationNTP\tsp.db`
 {% endhint %}
 
-```
-%LOCALAPPDATA%\MetaheuristicOptimizationNTP\tsp.db
-```
-
 {% hint style="info" %}
 The project targets `net10.0-windows`. It cannot run on macOS or Linux.
 {% endhint %}
