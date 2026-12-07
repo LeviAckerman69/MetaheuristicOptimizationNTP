@@ -2,7 +2,6 @@
 description: >-
   A Windows application for exploring the Travelling Salesman Problem with a
   genetic algorithm.
-hidden: true
 ---
 
 # MetaheuristicOptimizationNTP
@@ -40,7 +39,7 @@ For `n` towns with symmetric distances, there are `(n − 1)! / 2` distinct tour
 
 ### What you can do
 
-<table data-view="cards"><thead><tr><th>Explore</th><th data-card-target data-type="content-ref">Guide</th></tr></thead><tbody><tr><td>Create a map, seed routes, and evolve a solution.</td><td><a href="readme/use-the-application.md">use-the-application.md</a></td></tr><tr><td>Understand selection, crossover, mutation, and survival.</td><td><a href="readme/genetic-algorithm.md">genetic-algorithm.md</a></td></tr><tr><td>Save evidence and compare operator outcomes.</td><td><a href="readme/experiment-runs.md">experiment-runs.md</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th>Explore</th><th data-card-target data-type="content-ref">Guide</th></tr></thead><tbody><tr><td>Create a map, seed routes, and evolve a solution.</td><td><a href="readme/a-tour-of-the-application.md">a-tour-of-the-application.md</a></td></tr><tr><td>Understand selection, crossover, mutation, and survival.</td><td><a href="readme/the-algorithm-in-depth.md">the-algorithm-in-depth.md</a></td></tr><tr><td>Save evidence and compare operator outcomes.</td><td><a href="readme/experiment-runs.md">experiment-runs.md</a></td></tr></tbody></table>
 
 ### Start here
 
@@ -54,12 +53,12 @@ Routes minimize Euclidean distance measured in canvas pixels. Lower fitness valu
 [getting-started.md](readme/getting-started.md)
 {% endcontent-ref %}
 
-{% content-ref url="readme/use-the-application.md" %}
-[use-the-application.md](readme/use-the-application.md)
+{% content-ref url="readme/a-tour-of-the-application.md" %}
+[a-tour-of-the-application.md](readme/a-tour-of-the-application.md)
 {% endcontent-ref %}
 
-{% content-ref url="readme/genetic-algorithm.md" %}
-[genetic-algorithm.md](readme/genetic-algorithm.md)
+{% content-ref url="readme/the-algorithm-in-depth.md" %}
+[the-algorithm-in-depth.md](readme/the-algorithm-in-depth.md)
 {% endcontent-ref %}
 
 {% content-ref url="readme/experiment-runs.md" %}

@@ -1,10 +1,10 @@
 ---
-description: Create a TSP problem, configure the population, and evolve routes.
+description: Draw towns, configure a population, evolve routes, and save runs.
 ---
 
-# Use the application
+# A tour of the application
 
-## Use the application
+## A tour of the application
 
 {% stepper %}
 {% step %}

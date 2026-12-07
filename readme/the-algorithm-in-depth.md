@@ -1,12 +1,10 @@
 ---
-description: >-
-  Understand the representation, selection, crossover, mutation, and replacement
-  strategy.
+description: Understand representation, selection, crossover, mutation, and replacement.
 ---
 
-# Genetic algorithm
+# The algorithm in depth
 
-## Genetic algorithm
+## The algorithm in depth
 
 ### Representation and fitness
 

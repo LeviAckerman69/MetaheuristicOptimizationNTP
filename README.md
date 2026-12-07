@@ -2,6 +2,7 @@
 description: >-
   A Windows desktop application that solves the Travelling Salesman Problem with
   a genetic algorithm.
+hidden: true
 ---
 
 # MetaheuristicOptimizationNTP
