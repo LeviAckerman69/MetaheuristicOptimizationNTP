@@ -4,8 +4,6 @@ description: Explore the project structure and implementation design.
 
 # Architecture
 
-## Architecture
-
 ### Project structure
 
 ```

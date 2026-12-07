@@ -4,8 +4,6 @@ description: Learn why the Travelling Salesman Problem needs intelligent search.
 
 # The problem
 
-## The problem
-
 Given a set of towns, find the shortest closed tour that visits each town once.
 
 For `n` towns with symmetric distances, there are `(n − 1)! / 2` distinct tours.

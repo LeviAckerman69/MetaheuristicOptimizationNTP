@@ -4,8 +4,6 @@ description: Save, review, and analyse reproducible optimization runs.
 
 # Experiment runs
 
-## Experiment runs
-
 ### Save a run
 
 Create a population, evolve it, and stop evolution. While logged in, select **Runs → Save current run…**.

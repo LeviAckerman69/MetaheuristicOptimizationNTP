@@ -4,8 +4,6 @@ description: Understand local SQLite storage, migrations, and the data model.
 
 # Database and migrations
 
-## Database and migrations
-
 The application applies EF Core migrations at startup. It does not use `EnsureCreated`.
 
 Existing towns and accounts are preserved. Before upgrading an older database, the application creates a one-time backup beside the database: `tsp.db.before-migrations.bak`.

@@ -4,8 +4,6 @@ description: Understand representation, selection, crossover, mutation, and repl
 
 # The algorithm in depth
 
-## The algorithm in depth
-
 ### Representation and fitness
 
 A solution is a permutation of town indices. It represents a closed tour that returns to its starting town. Every town appears exactly once.

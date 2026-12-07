@@ -4,8 +4,6 @@ description: Understand the current constraints of the application.
 
 # Known limitations
 
-## Known limitations
-
 * **Distances use canvas pixels.** Fitness has no real-world unit.
 * **GA parameters are fixed.** Tournament size is 5. Inversion and scramble use 20% segments. Every child mutates, and replacement removes the worst solution.
 * **Operators have equal probability.** The application does not weight or adapt operator selection.

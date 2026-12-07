@@ -4,8 +4,6 @@ description: Review the runtime, UI, persistence, packages, and tooling.
 
 # Tech stack
 
-## Tech stack
-
 | Area               | Technology                                                                                             |
 | ------------------ | ------------------------------------------------------------------------------------------------------ |
 | Language / runtime | C# (`LangVersion` preview), .NET 10 (`net10.0-windows`)                                                |

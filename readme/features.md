@@ -4,8 +4,6 @@ description: Explore the application capabilities.
 
 # Features
 
-## Features
-
 * **Interactive problem editor:** Click to place towns, drag to move them, and right-click to remove them. Every change persists immediately.
 * **Genetic-algorithm toolkit:** Use tournament selection, PMX, Cycle, and Order crossover, plus Swap, Insert, Inversion, and Scramble mutation.
 * **Live evolution:** Run continuously, stop and resume, or advance one step at a time.

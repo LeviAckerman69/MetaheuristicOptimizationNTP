@@ -4,8 +4,6 @@ description: Measure crossover, mutation, and best-route improvements.
 
 # Analysing your results
 
-## Analysing your results
-
 Smaller fitness values mean shorter routes.
 
 | Measure                                        | Formula                                                  |

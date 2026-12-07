@@ -6,8 +6,6 @@ description: >-
 
 # MetaheuristicOptimizationNTP
 
-## MetaheuristicOptimizationNTP
-
 > Scatter towns across the canvas. Then evolve a shorter route home.
 
 Build TSP problems, watch routes improve, and inspect every saved experiment. The application uses a genetic algorithm built with C#, WPF, and MVVM.

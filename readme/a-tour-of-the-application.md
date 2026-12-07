@@ -4,8 +4,6 @@ description: Draw towns, configure a population, evolve routes, and save runs.
 
 # A tour of the application
 
-## A tour of the application
-
 {% stepper %}
 {% step %}
 ### Define the problem

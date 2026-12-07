@@ -4,8 +4,6 @@ description: Install and run MetaheuristicOptimizationNTP on Windows.
 
 # Getting started
 
-## Getting started
-
 ### Requirements
 
 * Windows, because the application uses WPF.
