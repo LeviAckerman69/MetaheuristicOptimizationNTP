@@ -8,5 +8,5 @@ site:
       path: project-documentation
       default: true
       content:
-        directory: .
+        directory: ./
         language: en
