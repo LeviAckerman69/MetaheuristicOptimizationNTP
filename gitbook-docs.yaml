@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: MetaheuristicOptimizationNTP
+  structure:
+    - type: space
+      key: project-documentation
+      title: Project Documentation
+      path: project-documentation
+      default: true
+      content:
+        directory: .
+        language: en
