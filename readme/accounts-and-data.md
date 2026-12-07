@@ -35,11 +35,15 @@ tsp.db.before-migrations.bak
 | `ExperimentRuns` | Stores saved runs, notes, town snapshots, and route previews. |
 | `EvolutionSteps` | Stores individual steps for a saved run.                      |
 
+The database lives at `%LOCALAPPDATA%\MetaheuristicOptimizationNTP\tsp.db`. The initial migration accepts existing `Towns` and `Users` tables without recreating them.
+
 ### Add a migration
 
+{% code title="PowerShell" %}
 ```powershell
 dotnet tool restore
 dotnet ef migrations add DescribeYourChange --project MetaheuristicOptimizationNTP.csproj --output-dir Database/Migrations
 ```
+{% endcode %}
 
 Restart the application to apply the migration. Do not use `EnsureCreated` alongside migrations.

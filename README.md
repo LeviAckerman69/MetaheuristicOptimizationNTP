@@ -6,9 +6,15 @@ description: >-
 
 # MetaheuristicOptimizationNTP
 
-## Metaheuristic Optimization for TSP
+## MetaheuristicOptimizationNTP
 
-Build town maps, evolve routes, and save reproducible experiment runs. This Windows application uses a genetic algorithm to solve the Travelling Salesman Problem.
+> Scatter towns across the canvas. Then evolve a shorter route home.
+
+Build TSP problems, watch routes improve, and inspect every saved experiment. The application uses a genetic algorithm built with C#, WPF, and MVVM.
+
+### What you can do
+
+<table data-view="cards"><thead><tr><th>Explore</th><th data-card-target data-type="content-ref">Guide</th></tr></thead><tbody><tr><td>Create a map, seed routes, and evolve a solution.</td><td><a href="readme/use-the-application.md">use-the-application.md</a></td></tr><tr><td>Understand selection, crossover, mutation, and survival.</td><td><a href="readme/genetic-algorithm.md">genetic-algorithm.md</a></td></tr><tr><td>Save evidence and compare operator outcomes.</td><td><a href="readme/experiment-runs.md">experiment-runs.md</a></td></tr></tbody></table>
 
 ### Start here
 
@@ -42,7 +48,7 @@ Routes minimize Euclidean distance measured in canvas pixels. Lower fitness valu
 [architecture-and-limitations.md](readme/architecture-and-limitations.md)
 {% endcontent-ref %}
 
-## Database migrations
+### Database migrations
 
 The application applies EF Core migrations on startup instead of using `EnsureCreated`. Existing towns and accounts are preserved. Before upgrading a database created by an older version, the application makes a one-time SQLite backup beside it: `tsp.db.before-migrations.bak`. The initial migration accepts the existing `Towns` and `Users` tables without recreating them.
 
@@ -55,7 +61,7 @@ dotnet ef migrations add DescribeYourChange --project MetaheuristicOptimizationN
 
 Restart the application to apply the migration. Do not use `EnsureCreated` alongside migrations.
 
-## Saving experiment runs
+### Saving experiment runs
 
 Create a population, evolve it, and stop evolution. Log in and choose **Runs → Save current run…**. Enter a name and optional notes. The saved summary includes the owner, population creation time, initial best distance, and current best distance. Creating a new population starts a new experiment; stopping and resuming evolution continues the same experiment. Changing town coordinates or adding/removing towns clears the current population and experiment.
 
