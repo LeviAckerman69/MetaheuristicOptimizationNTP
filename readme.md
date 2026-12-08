@@ -37,7 +37,7 @@ For `n` towns with symmetric distances, there are `(n − 1)! / 2` distinct tour
 
 ### What you can do
 
-<table data-view="cards"><thead><tr><th>Explore</th><th data-card-target data-type="content-ref">Guide</th></tr></thead><tbody><tr><td>Create a map, seed routes, and evolve a solution.</td><td><a href="readme/a-tour-of-the-application.md">a-tour-of-the-application.md</a></td></tr><tr><td>Understand selection, crossover, mutation, and survival.</td><td><a href="readme/the-algorithm-in-depth.md">the-algorithm-in-depth.md</a></td></tr><tr><td>Save evidence and compare operator outcomes.</td><td><a href="readme/experiment-runs.md">experiment-runs.md</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th>Explore</th><th data-card-target data-type="content-ref">Guide</th></tr></thead><tbody><tr><td>Create a map, seed routes, and evolve a solution.</td><td><a href="a-tour-of-the-application.md">a-tour-of-the-application.md</a></td></tr><tr><td>Understand selection, crossover, mutation, and survival.</td><td><a href="the-algorithm-in-depth.md">the-algorithm-in-depth.md</a></td></tr><tr><td>Save evidence and compare operator outcomes.</td><td><a href="experiment-runs.md">experiment-runs.md</a></td></tr></tbody></table>
 
 ### Start here
 
@@ -47,28 +47,28 @@ Use the guides below to install the application, create a problem, run an experi
 Routes minimize Euclidean distance measured in canvas pixels. Lower fitness values are better.
 {% endhint %}
 
-{% content-ref url="readme/getting-started.md" %}
-[getting-started.md](readme/getting-started.md)
+{% content-ref url="getting-started.md" %}
+[getting-started.md](getting-started.md)
 {% endcontent-ref %}
 
-{% content-ref url="readme/a-tour-of-the-application.md" %}
-[a-tour-of-the-application.md](readme/a-tour-of-the-application.md)
+{% content-ref url="a-tour-of-the-application.md" %}
+[a-tour-of-the-application.md](a-tour-of-the-application.md)
 {% endcontent-ref %}
 
-{% content-ref url="readme/the-algorithm-in-depth.md" %}
-[the-algorithm-in-depth.md](readme/the-algorithm-in-depth.md)
+{% content-ref url="the-algorithm-in-depth.md" %}
+[the-algorithm-in-depth.md](the-algorithm-in-depth.md)
 {% endcontent-ref %}
 
-{% content-ref url="readme/experiment-runs.md" %}
-[experiment-runs.md](readme/experiment-runs.md)
+{% content-ref url="experiment-runs.md" %}
+[experiment-runs.md](experiment-runs.md)
 {% endcontent-ref %}
 
-{% content-ref url="readme/accounts.md" %}
-[accounts.md](readme/accounts.md)
+{% content-ref url="accounts.md" %}
+[accounts.md](accounts.md)
 {% endcontent-ref %}
 
-{% content-ref url="readme/architecture.md" %}
-[architecture.md](readme/architecture.md)
+{% content-ref url="architecture.md" %}
+[architecture.md](architecture.md)
 {% endcontent-ref %}
 
 ### Technology
