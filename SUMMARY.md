@@ -1,7 +1,6 @@
 # Table of contents
 
 * [MetaheuristicOptimizationNTP](README.md)
-* [MetaheuristicOptimizationNTP](readme.md)
 * [The problem](the-problem.md)
 * [Features](features.md)
 * [Tech stack](tech-stack.md)
@@ -15,3 +14,4 @@
 * [Database and migrations](database-and-migrations.md)
 * [Known limitations](known-limitations.md)
 * [Ideas for future work](ideas-for-future-work.md)
+* [MetaheuristicOptimizationNTP](<README (1).md>)
